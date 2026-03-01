@@ -10,10 +10,12 @@ Java console-based banking system project demonstrating:
 
 ## How to Run
 
-1.  Open project folder in VS Code.
-2.  Compie all files: Account.java Bank.java BankingSystem.java
+1.  Open the project folder in VS Code.
+2.  Compile all files:
+    Account.java Bank.java BankingSystem.java
     SavingsAccounts.java
-3.  Run the program: BakningSystem.java
+3.  Run the program:
+   BakningSystem.java
 
 
 **Author:** Lawayne Buelow
